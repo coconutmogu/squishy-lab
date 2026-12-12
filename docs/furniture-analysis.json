@@ -1,0 +1,412 @@
+[
+  {
+    "name": "粉色沙发",
+    "id": "sofa",
+    "bytes": 65095376,
+    "nodes": [
+      {
+        "mesh": 0,
+        "name": "mesh_uv.obj"
+      }
+    ],
+    "meshes": [
+      {
+        "primitives": [
+          {
+            "position": {
+              "bufferView": 1,
+              "byteOffset": 0,
+              "componentType": 5126,
+              "normalized": false,
+              "count": 268978,
+              "type": "VEC3",
+              "max": [
+                0.836548388004303,
+                0.9000000357627869,
+                0.8981667160987854
+              ],
+              "min": [
+                -0.836548388004303,
+                -0.9000000357627869,
+                -0.8981667160987854
+              ]
+            },
+            "indices": 1500000,
+            "attributes": {
+              "POSITION": 1,
+              "TEXCOORD_0": 2
+            }
+          }
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "metallicFactor": 1,
+          "roughnessFactor": 1,
+          "baseColorTexture": {
+            "index": 0,
+            "texCoord": 0
+          },
+          "metallicRoughnessTexture": {
+            "index": 1,
+            "texCoord": 0
+          }
+        },
+        "emissiveFactor": [
+          0,
+          0,
+          0
+        ],
+        "alphaMode": "OPAQUE",
+        "doubleSided": false,
+        "name": "defaultMat"
+      }
+    ],
+    "images": [
+      {
+        "mimeType": "image/png",
+        "bufferView": 2
+      },
+      {
+        "mimeType": "image/png",
+        "bufferView": 3
+      }
+    ]
+  },
+  {
+    "name": "白色椅子",
+    "id": "chair",
+    "bytes": 27739780,
+    "nodes": [
+      {
+        "mesh": 0,
+        "name": "mesh_uv.obj"
+      }
+    ],
+    "meshes": [
+      {
+        "primitives": [
+          {
+            "position": {
+              "bufferView": 1,
+              "byteOffset": 0,
+              "componentType": 5126,
+              "normalized": false,
+              "count": 270102,
+              "type": "VEC3",
+              "max": [
+                0.503198504447937,
+                0.8999999761581421,
+                0.489133358001709
+              ],
+              "min": [
+                -0.503198504447937,
+                -0.8999999761581421,
+                -0.489133358001709
+              ]
+            },
+            "indices": 1499922,
+            "attributes": {
+              "POSITION": 1,
+              "TEXCOORD_0": 2
+            }
+          }
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "metallicFactor": 1,
+          "roughnessFactor": 1,
+          "baseColorTexture": {
+            "index": 0,
+            "texCoord": 0
+          },
+          "metallicRoughnessTexture": {
+            "index": 1,
+            "texCoord": 0
+          }
+        },
+        "emissiveFactor": [
+          0,
+          0,
+          0
+        ],
+        "alphaMode": "OPAQUE",
+        "doubleSided": false,
+        "name": "defaultMat"
+      }
+    ],
+    "images": [
+      {
+        "mimeType": "image/png",
+        "bufferView": 2
+      },
+      {
+        "mimeType": "image/png",
+        "bufferView": 3
+      }
+    ]
+  },
+  {
+    "name": "盆栽",
+    "id": "plant",
+    "bytes": 51859208,
+    "nodes": [
+      {
+        "mesh": 0,
+        "name": "mesh_uv.obj"
+      }
+    ],
+    "meshes": [
+      {
+        "primitives": [
+          {
+            "position": {
+              "bufferView": 1,
+              "byteOffset": 0,
+              "componentType": 5126,
+              "normalized": false,
+              "count": 319094,
+              "type": "VEC3",
+              "max": [
+                0.4525825083255768,
+                0.9000000357627869,
+                0.44672882556915283
+              ],
+              "min": [
+                -0.4525825083255768,
+                -0.9000000357627869,
+                -0.44672882556915283
+              ]
+            },
+            "indices": 1500000,
+            "attributes": {
+              "POSITION": 1,
+              "TEXCOORD_0": 2
+            }
+          }
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "metallicFactor": 1,
+          "roughnessFactor": 1,
+          "baseColorTexture": {
+            "index": 0,
+            "texCoord": 0
+          },
+          "metallicRoughnessTexture": {
+            "index": 1,
+            "texCoord": 0
+          }
+        },
+        "emissiveFactor": [
+          0,
+          0,
+          0
+        ],
+        "alphaMode": "OPAQUE",
+        "doubleSided": false,
+        "name": "defaultMat"
+      }
+    ],
+    "images": [
+      {
+        "mimeType": "image/png",
+        "bufferView": 2
+      },
+      {
+        "mimeType": "image/png",
+        "bufferView": 3
+      }
+    ]
+  },
+  {
+    "name": "落地灯",
+    "id": "lamp",
+    "bytes": 21624364,
+    "nodes": [
+      {
+        "mesh": 0,
+        "name": "mesh_uv.obj"
+      }
+    ],
+    "meshes": [
+      {
+        "primitives": [
+          {
+            "position": {
+              "bufferView": 1,
+              "byteOffset": 0,
+              "componentType": 5126,
+              "normalized": false,
+              "count": 271525,
+              "type": "VEC3",
+              "max": [
+                0.21065117418766022,
+                0.8999999761581421,
+                0.20963865518569946
+              ],
+              "min": [
+                -0.21065117418766022,
+                -0.8999999761581421,
+                -0.20963865518569946
+              ]
+            },
+            "indices": 1499898,
+            "attributes": {
+              "POSITION": 1,
+              "TEXCOORD_0": 2
+            }
+          }
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "metallicFactor": 1,
+          "roughnessFactor": 1,
+          "baseColorTexture": {
+            "index": 0,
+            "texCoord": 0
+          },
+          "metallicRoughnessTexture": {
+            "index": 1,
+            "texCoord": 0
+          }
+        },
+        "emissiveFactor": [
+          0,
+          0,
+          0
+        ],
+        "alphaMode": "OPAQUE",
+        "doubleSided": false,
+        "name": "defaultMat"
+      }
+    ],
+    "images": [
+      {
+        "mimeType": "image/png",
+        "bufferView": 2
+      },
+      {
+        "mimeType": "image/png",
+        "bufferView": 3
+      }
+    ]
+  },
+  {
+    "name": "吐司",
+    "id": "toast",
+    "bytes": 53494536,
+    "nodes": [
+      {
+        "mesh": 0,
+        "name": "mesh_uv.obj"
+      }
+    ],
+    "meshes": [
+      {
+        "primitives": [
+          {
+            "position": {
+              "bufferView": 1,
+              "byteOffset": 0,
+              "componentType": 5126,
+              "normalized": false,
+              "count": 264568,
+              "type": "VEC3",
+              "max": [
+                0.9000000357627869,
+                0.7751333117485046,
+                0.5314992666244507
+              ],
+              "min": [
+                -0.9000000357627869,
+                -0.7751333117485046,
+                -0.5314992666244507
+              ]
+            },
+            "indices": 1498710,
+            "attributes": {
+              "POSITION": 1,
+              "TEXCOORD_0": 2
+            }
+          }
+        ]
+      }
+    ],
+    "materials": [
+      {
+        "pbrMetallicRoughness": {
+          "baseColorFactor": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "metallicFactor": 1,
+          "roughnessFactor": 1,
+          "baseColorTexture": {
+            "index": 0,
+            "texCoord": 0
+          },
+          "metallicRoughnessTexture": {
+            "index": 1,
+            "texCoord": 0
+          }
+        },
+        "emissiveFactor": [
+          0,
+          0,
+          0
+        ],
+        "alphaMode": "OPAQUE",
+        "doubleSided": false,
+        "name": "defaultMat"
+      }
+    ],
+    "images": [
+      {
+        "mimeType": "image/png",
+        "bufferView": 2
+      },
+      {
+        "mimeType": "image/png",
+        "bufferView": 3
+      }
+    ]
+  }
+]

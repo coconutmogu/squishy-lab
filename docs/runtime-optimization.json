@@ -1,0 +1,51 @@
+[
+  {
+    "name": "sofa",
+    "originalBytes": 65095376,
+    "runtimeBytes": 13712676,
+    "textureLimit": 1024,
+    "geometryUnchanged": true
+  },
+  {
+    "name": "chair",
+    "originalBytes": 27739780,
+    "runtimeBytes": 12621488,
+    "textureLimit": 1024,
+    "geometryUnchanged": true
+  },
+  {
+    "name": "plant",
+    "originalBytes": 51859208,
+    "runtimeBytes": 14798096,
+    "textureLimit": 1024,
+    "geometryUnchanged": true
+  },
+  {
+    "name": "lamp",
+    "originalBytes": 21624364,
+    "runtimeBytes": 12251240,
+    "textureLimit": 1024,
+    "geometryUnchanged": true
+  },
+  {
+    "name": "toast",
+    "originalBytes": 53494536,
+    "runtimeBytes": 20784920,
+    "textureLimit": 2048,
+    "geometryUnchanged": true
+  },
+  {
+    "name": "lychee",
+    "originalBytes": 67728696,
+    "runtimeBytes": 23386892,
+    "textureLimit": 2048,
+    "geometryUnchanged": true
+  },
+  {
+    "name": "pink-table",
+    "originalBytes": 32426284,
+    "runtimeBytes": 12437648,
+    "textureLimit": 1024,
+    "geometryUnchanged": true
+  }
+]
